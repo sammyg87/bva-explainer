@@ -1,0 +1,78 @@
+entry_id,date,month,account,account_name,vendor_customer,amount,memo
+JE-202607-0011,2026-07-10,2026-07,4020,Table grape sales,Export - Harbor Trading,332611.95,
+JE-202607-0010,2026-07-16,2026-07,4020,Table grape sales,Northwest Grocers,225443.43,
+JE-202607-0009,2026-07-20,2026-07,4020,Table grape sales,Sunbelt Produce Co,184504.62,
+JE-202607-0022,2026-07-05,2026-07,5000,Harvest labor,Payroll - harvest crew B,53482.58,
+JE-202607-0021,2026-07-15,2026-07,5000,Harvest labor,Payroll - harvest crew A,61528.64,
+JE-202607-0023,2026-07-20,2026-07,5000,Harvest labor,Contract labor - Rivera FLC,71648.78,
+JE-202607-0032,2026-07-17,2026-07,5010,Field labor,Payroll - field crew,109150.0,
+JE-202607-0036,2026-07-05,2026-07,5100,Diesel fuel,Central Valley Fuel,36900.21,Bulk diesel delivery
+JE-202607-0037,2026-07-22,2026-07,5100,Diesel fuel,Kings River Petroleum,36435.79,Bulk diesel delivery
+JE-202607-0044,2026-07-04,2026-07,5200,Fertilizer,Westside Ag Supply,25215.0,
+JE-202607-0049,2026-07-18,2026-07,5210,Crop protection chemicals,Tulare Crop Care,21020.21,
+JE-202607-0048,2026-07-23,2026-07,5210,Crop protection chemicals,Westside Ag Supply,32109.79,
+JE-202607-0056,2026-07-07,2026-07,5300,Packing materials,Golden State Corrugated,35880.0,Cartons incl. fuel/fiber surcharge
+JE-202607-0061,2026-07-24,2026-07,5400,Irrigation water,Alta Irrigation District,62475.0,Water delivery
+JE-202607-0065,2026-07-03,2026-07,6000,Equipment repairs,Visalia Tractor & Implement,3758.61,
+JE-202607-0066,2026-07-24,2026-07,6000,Equipment repairs,Ramos Welding,4891.39,
+JE-202607-0074,2026-07-26,2026-07,6100,Insurance,Farm Mutual Insurance,14500.0,
+JE-202608-0013,2026-08-08,2026-08,4020,Table grape sales,Northwest Grocers,260456.98,
+JE-202608-0014,2026-08-25,2026-08,4020,Table grape sales,Export - Harbor Trading,410194.39,
+JE-202608-0012,2026-08-27,2026-08,4020,Table grape sales,Sunbelt Produce Co,303778.63,
+JE-202608-0026,2026-08-09,2026-08,5000,Harvest labor,Contract labor - Rivera FLC,101143.77,
+JE-202608-0024,2026-08-14,2026-08,5000,Harvest labor,Payroll - harvest crew A,64514.88,
+JE-202608-0025,2026-08-21,2026-08,5000,Harvest labor,Payroll - harvest crew B,85261.35,
+JE-202608-0033,2026-08-14,2026-08,5010,Field labor,Payroll - field crew,106662.5,
+JE-202608-0039,2026-08-08,2026-08,5100,Diesel fuel,Kings River Petroleum,36500.38,Bulk diesel delivery
+JE-202608-0038,2026-08-10,2026-08,5100,Diesel fuel,Central Valley Fuel,39366.62,Bulk diesel delivery
+JE-202608-0045,2026-08-15,2026-08,5200,Fertilizer,Westside Ag Supply,15000.0,
+JE-202608-0051,2026-08-07,2026-08,5210,Crop protection chemicals,Tulare Crop Care,30105.66,
+JE-202608-0050,2026-08-17,2026-08,5210,Crop protection chemicals,Westside Ag Supply,20720.34,
+JE-202608-0057,2026-08-05,2026-08,5300,Packing materials,Golden State Corrugated,46516.0,Cartons incl. fuel/fiber surcharge
+JE-202608-0062,2026-08-05,2026-08,5400,Irrigation water,Alta Irrigation District,49725.0,Water delivery
+JE-202608-0067,2026-08-20,2026-08,6000,Equipment repairs,Visalia Tractor & Implement,4773.31,
+JE-202608-0068,2026-08-27,2026-08,6000,Equipment repairs,Ramos Welding,4646.69,
+JE-202608-0075,2026-08-11,2026-08,6100,Insurance,Farm Mutual Insurance,14500.0,
+JE-202609-0002,2026-09-07,2026-09,4000,Mandarin sales,Valley Fresh Markets,67357.02,
+JE-202609-0001,2026-09-10,2026-09,4000,Mandarin sales,Sunbelt Produce Co,120756.58,
+JE-202609-0003,2026-09-26,2026-09,4000,Mandarin sales,Pacific Retail Group,89086.4,
+JE-202609-0017,2026-09-06,2026-09,4020,Table grape sales,Export - Harbor Trading,189977.0,
+JE-202609-0016,2026-09-13,2026-09,4020,Table grape sales,Northwest Grocers,202288.54,
+JE-202609-0015,2026-09-27,2026-09,4020,Table grape sales,Sunbelt Produce Co,230774.46,
+JE-202609-0028,2026-09-05,2026-09,5000,Harvest labor,Contract labor - Rivera FLC,149920.0,"Early mandarin pick - Blocks 7,9 (pulled from Oct)"
+JE-202609-0027,2026-09-25,2026-09,5000,Harvest labor,Payroll - harvest crew A,152000.0,Grape harvest
+JE-202609-0034,2026-09-14,2026-09,5010,Field labor,Payroll - field crew,107300.0,
+JE-202609-0040,2026-09-23,2026-09,5100,Diesel fuel,Central Valley Fuel,45517.43,Bulk diesel delivery
+JE-202609-0041,2026-09-25,2026-09,5100,Diesel fuel,Kings River Petroleum,38296.57,Bulk diesel delivery
+JE-202609-0046,2026-09-09,2026-09,5200,Fertilizer,Westside Ag Supply,18270.0,
+JE-202609-0052,2026-09-20,2026-09,5210,Crop protection chemicals,Westside Ag Supply,25100.72,
+JE-202609-0053,2026-09-20,2026-09,5210,Crop protection chemicals,Tulare Crop Care,24649.28,
+JE-202609-0059,2026-09-04,2026-09,5300,Packing materials,Golden State Corrugated,4608.0,Fiber surcharge effective Sep 1 (~10%)
+JE-202609-0058,2026-09-27,2026-09,5300,Packing materials,Golden State Corrugated,44160.0,Cartons at contract price $1.15
+JE-202609-0063,2026-09-22,2026-09,5400,Irrigation water,Alta Irrigation District,35275.0,Water delivery
+JE-202609-0069,2026-09-11,2026-09,6000,Equipment repairs,Pump & Well Services Inc,18400.0,"Well #3 pump rebuild - emergency, non-recurring"
+JE-202609-0071,2026-09-23,2026-09,6000,Equipment repairs,Ramos Welding,4250.0,Trailer frame repair
+JE-202609-0070,2026-09-27,2026-09,6000,Equipment repairs,Visalia Tractor & Implement,5230.0,Tractor service
+JE-202609-0076,2026-09-27,2026-09,6100,Insurance,Farm Mutual Insurance,14500.0,
+JE-202610-0006,2026-10-04,2026-10,4000,Mandarin sales,Pacific Retail Group,496283.17,
+JE-202610-0005,2026-10-16,2026-10,4000,Mandarin sales,Valley Fresh Markets,571107.33,
+JE-202610-0004,2026-10-21,2026-10,4000,Mandarin sales,Sunbelt Produce Co,326609.5,
+JE-202610-0007,2026-10-19,2026-10,4010,Navel orange sales,Valley Fresh Markets,116137.67,
+JE-202610-0008,2026-10-22,2026-10,4010,Navel orange sales,Pacific Retail Group,144262.33,
+JE-202610-0020,2026-10-04,2026-10,4020,Table grape sales,Export - Harbor Trading,59735.51,
+JE-202610-0019,2026-10-11,2026-10,4020,Table grape sales,Northwest Grocers,31661.48,
+JE-202610-0018,2026-10-22,2026-10,4020,Table grape sales,Sunbelt Produce Co,31513.01,
+JE-202610-0029,2026-10-05,2026-10,5000,Harvest labor,Payroll - harvest crew A,139084.15,
+JE-202610-0031,2026-10-06,2026-10,5000,Harvest labor,Contract labor - Rivera FLC,181651.12,
+JE-202610-0030,2026-10-10,2026-10,5000,Harvest labor,Payroll - harvest crew B,170904.73,
+JE-202610-0035,2026-10-11,2026-10,5010,Field labor,Payroll - field crew,105090.0,
+JE-202610-0042,2026-10-27,2026-10,5100,Diesel fuel,Central Valley Fuel,39679.53,Bulk diesel delivery
+JE-202610-0043,2026-10-27,2026-10,5100,Diesel fuel,Kings River Petroleum,43555.47,Bulk diesel delivery
+JE-202610-0047,2026-10-21,2026-10,5200,Fertilizer,Westside Ag Supply,14080.0,
+JE-202610-0055,2026-10-15,2026-10,5210,Crop protection chemicals,Tulare Crop Care,27814.87,
+JE-202610-0054,2026-10-21,2026-10,5210,Crop protection chemicals,Westside Ag Supply,21107.13,
+JE-202610-0060,2026-10-07,2026-10,5300,Packing materials,Golden State Corrugated,111488.0,Cartons incl. fuel/fiber surcharge
+JE-202610-0064,2026-10-19,2026-10,5400,Irrigation water,Alta Irrigation District,24650.0,Water delivery
+JE-202610-0072,2026-10-08,2026-10,6000,Equipment repairs,Visalia Tractor & Implement,4552.46,
+JE-202610-0073,2026-10-17,2026-10,6000,Equipment repairs,Ramos Welding,4357.54,
+JE-202610-0077,2026-10-06,2026-10,6100,Insurance,Farm Mutual Insurance,14500.0,
